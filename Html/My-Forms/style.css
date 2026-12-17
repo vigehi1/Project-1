@@ -1,0 +1,48 @@
+ 
+        header{
+            background-color: blueviolet;
+
+        }
+        strong{
+            background-color: brown;
+        }
+        li{
+            border-width: 1px;
+            border-color: purple;
+        
+
+        }
+        input{
+            border: 1px rgb(251, 248, 251); 
+        }
+        [ type= "Email"] {
+            background-color: rgb(255, 255, 255);
+        }
+        form{
+            box-sizing: border-box;
+            width: 600px;
+            border: 1px gb(199, 169, 228);
+            padding: 10px;
+            margin: auto;
+            background-color: rgb(199, 169, 228);
+        
+        }
+        form > *{
+            margin: 10px;
+        }
+        form label{
+            width: 100px;
+            display: inline-block; 
+        }
+        .Fullname{
+            display: flex;
+        }
+        [type= "submit"]{
+            background-color: rgb(13, 233, 13);
+        
+        }
+        
+
+
+
+    

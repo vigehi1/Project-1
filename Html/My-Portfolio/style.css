@@ -1,0 +1,38 @@
+:root {
+    text-decoration-color: black;
+    background-color: aliceblue;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: var(background-color);
+    
+}
+a {color: var(link-color);
+
+}
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    height: 80px;
+}
+
+nav.main-nav {
+    flex-direction: column;
+}
+img{
+    border-radius: 20%;
+    width: 150px;
+    
+}
+ 

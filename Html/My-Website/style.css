@@ -1,0 +1,23 @@
+h2{
+    color: rgb(8, 8, 73);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    background-color: rgb(139, 216, 242);
+    text-align: center;
+}
+.main nav{
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+#sub nav{
+    padding: 10px;text-align: center;
+    text-decoration: none;
+}
+h1{
+    color: rgb(8, 8, 73);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    background-color: rgb(139, 216, 242);
+    text-align: center;
+}

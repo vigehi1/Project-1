@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./style.css" rel="stylesheet" type="text/css">
+    <title>My Website</title>
+    <style>
+        h1 {
+            font-family: Arial, sans-serif; color: rgb(8, 8, 73); background-color: rgb(139, 216, 242); 
+        }
+        body {
+            background-color: rgb(213, 234, 241)
+        }
+        p {
+                font-family: Arial, sans-serif; color: black;  
+        } 
+        </style>
+</head>
+
+<body>
+    <header>
+        <h1>Beatrice Vigehi</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="about.html" target="_blank">About</a></li>
+                <li><a href="index.html" target="_blank">index</a></li>
+                <li><a href="images.html" target="_blank">images</a></li>
+                <li><a href="contact.html" target="_blank">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>If you would like to get in touch with me, please fill out the form below:</p>
+            <form action="submit_form.php" method="post">
+                <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                </div>  
+                <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                </div>
+                <select name="subject" id="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="collaboration">Collaboration</option>
+                </select><br><br>
+                </div>
+                <div>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="30" required></textarea><br><br>
+                </div> 
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </main>
+    <footer>
+    </footer>
+    </footer>
+        <p style="text-align: center;"> &copy; 2026 Beatrice Vigehi. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
