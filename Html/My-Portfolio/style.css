@@ -23,16 +23,33 @@ nav{
 
     display: flex;
     justify-content: space-between;
-    padding: 50px;
+    padding: 0 50px;
     height: 80px;
 }
 
 nav.main-nav {
     flex-direction: column;
+    margin: 0 20px;
 }
-img{
-    border-radius: 20%;
-    width: 150px;
+nav.left a {
+    color: var(text-color);
+    font-size: 22px;
+    font-weight: 600;
+
+}
+nav.right a {
+    color: var(text-color);
+    margin: 0 20px;
+
+}
+nav.right a:last-child {
+    color: var(background-color);
+    background-color: var(text-color);
+    padding: 5px 15px;
+    border-radius: 5px;
     
 }
+
+
+
  
